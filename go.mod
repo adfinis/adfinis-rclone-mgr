@@ -8,7 +8,7 @@ require (
 	github.com/a-h/templ v0.3.1118
 	github.com/adrg/xdg v0.5.3
 	github.com/aymanbagabas/go-nativeclipboard v0.1.3
-	github.com/coreos/go-systemd/v22 v22.7.0
+	github.com/coreos/go-systemd/v22 v22.8.0
 	github.com/google/uuid v1.6.0
 	github.com/ncruces/zenity v0.10.15
 	github.com/rclone/rclone v1.76.0
